@@ -1,0 +1,95 @@
+{
+  "name": "Recorded Scenario",
+  "url": "about:blank",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "https://www.google.com/",
+      "delay": 1000
+    },
+    {
+      "type": "click",
+      "selector": "#APjFqb",
+      "delay": 1000
+    },
+    {
+      "type": "input",
+      "selector": "#APjFqb",
+      "value": "gemini",
+      "delay": 500
+    },
+    {
+      "type": "keydown",
+      "selector": "#APjFqb",
+      "value": "Enter",
+      "delay": 200
+    },
+    {
+      "type": "keydown",
+      "selector": "#APjFqb",
+      "value": "Enter",
+      "delay": 200
+    },
+    {
+      "type": "navigate",
+      "value": "https://www.google.com/search?q=gemini\u0026sca_esv=b3d55f6b8f16eba3\u0026source=hp\u0026ei=OLJDadqLHbGAjuMP_MfEqAE\u0026iflsig=AOw8s4IAAAAAaUPASPl4AtuIPjSRhg8916u7hY4VIN8W\u0026ved=0ahUKEwjah7mx08aRAxUxgGMGHfwjERUQ4dUDCBQ\u0026uact=5\u0026oq=gemini\u0026gs_lp=Egdnd3Mtd2l6IgZnZW1pbmkyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATILEAAYgAQYsQMYgwEyCBAAGIAEGLEDMggQABiABBixAzIIEAAYgAQYsQMyCxAAGIAEGLEDGIMBMgUQABiABDIIEAAYgAQYsQMyBRAAGIAESOwgUNYRWN8dcAF4AJABAJgBU6ABkgOqAQE2uAEDyAEA-AEBmAIHoAK4A6gCCsICExAAGIAEGEMYtAIY5wYYigUY6gLCAhUQLhiABBhDGLQCGOcGGIoFGOoCGArCAhAQABiABBixAxhDGIMBGIoFwgIKEAAYgAQYQxiKBZgDBPEFP1675PapAFKSBwE3oAeNHLIHATa4B7MDwgcDMi03yAcYgAgA\u0026sclient=gws-wiz",
+      "delay": 1000
+    },
+    {
+      "type": "scroll",
+      "y": 406,
+      "delay": 500
+    },
+    {
+      "type": "scroll",
+      "y": 560,
+      "delay": 500
+    },
+    {
+      "type": "scroll",
+      "y": 651,
+      "delay": 500
+    },
+    {
+      "type": "scroll",
+      "y": 549,
+      "delay": 500
+    },
+    {
+      "type": "scroll",
+      "y": 94,
+      "delay": 500
+    },
+    {
+      "type": "scroll",
+      "delay": 500
+    },
+    {
+      "type": "click",
+      "selector": "#_PrJDacG6Cvid4-EPloi2uAg_38",
+      "delay": 1000
+    },
+    {
+      "type": "navigate",
+      "value": "https://gemini.google.com/?hl=vi",
+      "delay": 1000
+    },
+    {
+      "type": "keydown",
+      "selector": "#app-root \u003e main \u003e side-navigation-v2 \u003e bard-sidenav-container \u003e bard-sidenav-content \u003e div:nth-of-type(2) \u003e div \u003e div:nth-of-type(2) \u003e chat-window \u003e div \u003e input-container \u003e div \u003e input-area-v2 \u003e div \u003e div \u003e div:nth-of-type(2) \u003e div \u003e div \u003e rich-textarea \u003e div",
+      "value": "Enter",
+      "delay": 200
+    },
+    {
+      "type": "keydown",
+      "selector": "#app-root \u003e main \u003e side-navigation-v2 \u003e bard-sidenav-container \u003e bard-sidenav-content \u003e div:nth-of-type(2) \u003e div \u003e div:nth-of-type(2) \u003e chat-window \u003e div \u003e input-container \u003e div \u003e input-area-v2 \u003e div \u003e div \u003e div:nth-of-type(2) \u003e div \u003e div \u003e rich-textarea \u003e div",
+      "value": "Enter",
+      "delay": 200
+    },
+    {
+      "type": "click",
+      "selector": "#app-root \u003e main \u003e side-navigation-v2 \u003e bard-sidenav-container \u003e bard-sidenav-content \u003e div:nth-of-type(2) \u003e div \u003e div:nth-of-type(2) \u003e chat-window \u003e div \u003e input-container \u003e div \u003e input-area-v2 \u003e div \u003e div \u003e div:nth-of-type(3) \u003e div:nth-of-type(2) \u003e div:nth-of-type(2) \u003e button",
+      "delay": 1000
+    }
+  ]
+}

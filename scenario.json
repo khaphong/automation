@@ -1,0 +1,45 @@
+{
+  "name": "Recorded Scenario",
+  "url": "about:blank",
+  "actions": [
+    {
+      "type": "navigate",
+      "value": "https://www.youtube.com/",
+      "delay": 1000
+    },
+    {
+      "type": "click",
+      "selector": "#center \u003e yt-searchbox \u003e div \u003e form \u003e input",
+      "delay": 1000
+    },
+    {
+      "type": "keydown",
+      "selector": "#center \u003e yt-searchbox \u003e div \u003e form \u003e input",
+      "value": "Backspace",
+      "delay": 200
+    },
+    {
+      "type": "keydown",
+      "selector": "#center \u003e yt-searchbox \u003e div \u003e form \u003e input",
+      "value": "Backspace",
+      "delay": 200
+    },
+    {
+      "type": "input",
+      "selector": "#center \u003e yt-searchbox \u003e div \u003e form \u003e input",
+      "value": "hieu thu 3",
+      "delay": 500
+    },
+    {
+      "type": "keydown",
+      "selector": "#center \u003e yt-searchbox \u003e div \u003e form \u003e input",
+      "value": "Enter",
+      "delay": 200
+    },
+    {
+      "type": "click",
+      "selector": "#inline-preview-player \u003e div \u003e video",
+      "delay": 1000
+    }
+  ]
+}
